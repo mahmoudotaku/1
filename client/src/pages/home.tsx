@@ -77,9 +77,6 @@ export default function Home() {
 
               {/* Name & Title */}
               <div className="mb-8">
-                <p className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-2 font-medium">
-                  ALIQUAM LOREM
-                </p>
                 <h1 className="text-2xl font-bold text-white mb-2">
                   mahmoudotaku24
                 </h1>
