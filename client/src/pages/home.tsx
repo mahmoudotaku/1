@@ -1,6 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import animeProfilePath from "@assets/5811940880590948241_1751205245212.jpg";
+import profileImg from "@assets/profile.jpg";
 import { 
   SiLinkedin, 
   SiInstagram, 
@@ -68,7 +68,7 @@ export default function Home() {
               <div className="relative mb-6">
                 <div className="w-24 h-24 mx-auto rounded-full overflow-hidden ring-4 ring-white/20 ring-offset-4 ring-offset-transparent">
                   <img 
-                    src={animeProfilePath}
+                    src={profileImg}
                     alt="mahmoudotaku24 Profile" 
                     className="w-full h-full object-cover"
                   />
