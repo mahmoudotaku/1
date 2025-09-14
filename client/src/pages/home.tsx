@@ -18,28 +18,28 @@ export default function Home() {
       url: "https://www.linkedin.com/in/محمود-الباشا-7a6a15319/",
       icon: SiLinkedin,
       color: "gradient-linkedin",
-      label: "Gravida posuere"
+      label: "LinkedIn Profile"
     },
     {
       name: "Instagram", 
       url: "https://www.instagram.com/mahmoudotaku24/",
       icon: SiInstagram,
       color: "gradient-instagram",
-      label: "Mattis urna amet"
+      label: "Instagram"
     },
     {
       name: "X (Twitter)",
       url: "https://x.com/Mahmoud_Otaku24", 
       icon: SiX,
       color: "gradient-twitter",
-      label: "Arcu lorem"
+      label: "X (Twitter)"
     },
     {
       name: "Facebook",
       url: "https://www.facebook.com/profile.php?id=61554155240416",
       icon: SiFacebook, 
       color: "gradient-facebook",
-      label: "Laoreet vulputat"
+      label: "Facebook Page"
     },
     {
       name: "GitHub",
@@ -78,9 +78,6 @@ export default function Home() {
                 <h1 className="text-2xl font-bold text-white mb-2">
                   Mahmoud hossam
                 </h1>
-                <p className="text-sm text-gray-300 leading-relaxed px-2">
-                  طالب ثانية عام - محب للبرمجة والذكاء الاصطناعي
-                </p>
               </div>
 
               {/* Social Buttons */}
