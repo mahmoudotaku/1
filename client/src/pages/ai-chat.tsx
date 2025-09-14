@@ -35,13 +35,21 @@ export default function AIChat() {
       queryClient.invalidateQueries({ queryKey: ["/api/chat/history"] });
       setMessage("");
     },
-    onError: (error) => {
+    onError: (error: any) => {
+      let errorMessage = "فشل في إرسال الرسالة. يرجى المحاولة مرة أخرى.";
+      
+      if (error instanceof Error) {
+        errorMessage = error.message || errorMessage;
+      } else if (error && typeof error === 'object' && error.message) {
+        errorMessage = error.message;
+      }
+      
       toast({
         title: "خطأ في الإرسال",
-        description: "فشل في إرسال الرسالة. تأكد من أن مفتاح Gemini API مُعرف بشكل صحيح.",
+        description: errorMessage,
         variant: "destructive",
       });
-      console.error("Chat error:", error);
+      console.error("Chat error details:", error);
     },
   });
 

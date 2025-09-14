@@ -116,12 +116,6 @@ export default function Home() {
             </CardContent>
           </Card>
 
-          {/* Bottom Text */}
-          <div className="text-center mt-8">
-            <p className="text-xs text-gray-500 uppercase tracking-[0.15em]">
-              Student & Tech Enthusiast
-            </p>
-          </div>
         </div>
       </div>
 
