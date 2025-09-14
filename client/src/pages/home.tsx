@@ -78,7 +78,7 @@ export default function Home() {
               {/* Name & Title */}
               <div className="mb-8">
                 <h1 className="text-2xl font-bold text-white mb-2">
-                  mahmoudotaku24
+                  Mahmoud hossam
                 </h1>
                 <p className="text-sm text-gray-300 leading-relaxed px-2">
                   طالب ثانية عام - محب للبرمجة والذكاء الاصطناعي
