@@ -59,9 +59,7 @@ export default function Home() {
       <div className="relative z-10 flex items-center justify-center min-h-screen py-12">
         <div className="max-w-md mx-auto px-4">
           {/* Profile Card - Matching Reference Design */}
-          <Card className="profile-card rounded-3xl p-8 transform hover:scale-105 transition-all duration-700 animate-float relative overflow-hidden">
-            {/* Shimmer Effect */}
-            <div className="absolute inset-0 shimmer opacity-30"></div>
+          <Card className="profile-card rounded-3xl p-8 relative overflow-hidden">
             
             <CardContent className="relative z-10 text-center">
               {/* Profile Image */}
@@ -131,10 +129,10 @@ export default function Home() {
       </div>
 
       {/* Floating Elements */}
-      <div className="absolute top-20 left-10 w-2 h-2 bg-blue-500/30 rounded-full animate-pulse-slow"></div>
-      <div className="absolute top-40 right-16 w-1 h-1 bg-purple-500/40 rounded-full animate-pulse-slow" style={{animationDelay: '1s'}}></div>
-      <div className="absolute bottom-32 left-20 w-1.5 h-1.5 bg-green-500/20 rounded-full animate-pulse-slow" style={{animationDelay: '2s'}}></div>
-      <div className="absolute bottom-20 right-8 w-1 h-1 bg-red-500/30 rounded-full animate-pulse-slow" style={{animationDelay: '0.5s'}}></div>
+      <div className="absolute top-20 left-10 w-2 h-2 bg-blue-500/30 rounded-full"></div>
+      <div className="absolute top-40 right-16 w-1 h-1 bg-purple-500/40 rounded-full"></div>
+      <div className="absolute bottom-32 left-20 w-1.5 h-1.5 bg-green-500/20 rounded-full"></div>
+      <div className="absolute bottom-20 right-8 w-1 h-1 bg-red-500/30 rounded-full"></div>
     </div>
   );
 }
